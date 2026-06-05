@@ -60,6 +60,11 @@ customer-churn-analysis/
 ├── data/                   # Dataset (if included)
 └── README.md
 
+📊 Dataset
+- Dataset: telco_churn_unclean.csv
+- Contains customer demographics, tenure, contract type, churn status
+- Used for analysis in Python, SQL, and Power BI
+  
 🚀 Business Impact
 
 This project helps businesses:
